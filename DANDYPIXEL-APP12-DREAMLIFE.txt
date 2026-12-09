@@ -6,7 +6,7 @@
   "ads": {
     "interstitial_enabled": true,
     "rewarded_enabled": true,
-    "interstitial_every_actions": 20,
+    "interstitial_every_actions": 8,
     "interstitial_cooldown_sec": 45,
     "first_interstitial_after_sec": 45,
     "rewarded_grace_sec": 30,
