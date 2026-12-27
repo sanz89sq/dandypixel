@@ -9,7 +9,7 @@
     "rewarded_enabled": true,
     "interstitial_every_actions": 4,
     "interstitial_cooldown_sec": 35,
-    "first_interstitial_after_sec": 60,
+    "first_interstitial_after_sec": 30,
     "app_open_enabled": true,
     "app_open_cooldown_sec": 60,
     "click_pause_sec": 60
