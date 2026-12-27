@@ -6,13 +6,13 @@
   "ads": {
     "interstitial_enabled": true,
     "rewarded_enabled": true,
-    "interstitial_every_actions": 8,
+    "interstitial_every_actions": 4,
     "interstitial_cooldown_sec": 45,
     "first_interstitial_after_sec": 45,
     "rewarded_grace_sec": 30,
     "max_interstitials_per_session": 15,
     "app_open_enabled": true,
-    "app_open_cooldown_sec": 180,
+    "app_open_cooldown_sec": 120,
     "app_open_min_background_sec": 20,
     "click_pause_sec": 60
   },
