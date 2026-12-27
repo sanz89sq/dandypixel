@@ -7,8 +7,8 @@
   "ads": {
     "interstitial_enabled": true,
     "rewarded_enabled": true,
-    "interstitial_every_actions": 8,
-    "interstitial_cooldown_sec": 25,
+    "interstitial_every_actions": 4,
+    "interstitial_cooldown_sec": 35,
     "first_interstitial_after_sec": 60,
     "app_open_enabled": true,
     "app_open_cooldown_sec": 60,
